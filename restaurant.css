@@ -1,0 +1,418 @@
+* {
+  font-family: "inter";
+}
+body {
+  padding: 0;
+  margin: 0;
+}
+#abfi {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #ffc107;
+  font-size: 30px;
+}
+
+#ata:hover {
+  transform: scale(1.4);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  height: 80px;
+}
+
+.div2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right: 40px;
+}
+.anav {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: space-around;
+}
+.anav:hover {
+  color: #ffc107;
+}
+.div1 {
+  display: flex;
+  padding-left: 60px;
+
+  gap: 40px;
+}
+.herosection {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7)),
+    url(https://i.pinimg.com/1200x/49/77/78/4977780622646ea62e4019750f777db9.jpg);
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+}
+#btnmenu {
+  width: 247px;
+  height: 47px;
+  background-color: #ffc107;
+  border-radius: 15px;
+  margin-top: 25px;
+  transition: 300ms;
+}
+#btnmenu a:hover {
+  background-color: #daa507;
+}
+.divhero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  transition: 300ms;
+}
+
+#abutton {
+  text-decoration: none;
+  font-weight: 800;
+  color: white;
+}
+#abutton:hover {
+  color: #000000;
+}
+#section2 {
+  padding: 0;
+  margin: 0;
+  padding-bottom: 450px;
+  width: 100%;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.divbox {
+  background-color: whitesmoke;
+  flex: 1;
+  width: 370px;
+  height: 450px;
+  border-radius: 15px;
+  border: #1b1b1b solid;
+  box-shadow: inset 0px 0px 10px 0px black;
+
+  transition: 300ms;
+}
+.divbox:hover {
+  transform: translateY(-10px);
+}
+#divcontainer {
+  display: flex;
+  gap: 40px;
+  padding-top: 40px;
+}
+#divh1p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#h1sec2 {
+}
+#psec2 {
+  color: gray;
+}
+.divbox img {
+  width: 370px;
+  height: 260px;
+  border-radius: 15px;
+}
+#divh3p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-inline-start: 20px;
+}
+strong {
+  color: #d4af37;
+  font-size: 20px;
+  margin-top: 15px;
+}
+.buttomsmenu {
+  color: #ffc107;
+  align-self: end;
+  margin-top: -25px;
+  margin-right: 20px;
+  background-color: transparent;
+  font-size: 16px;
+  width: 120px;
+  height: 40px;
+  border-color: #ffc107;
+  border-radius: 7px;
+}
+.buttomsmenu:hover {
+  background-color: #ffc107;
+  color: #000000;
+}
+.section33 {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  background-color: #f8f9fa;
+  flex-direction: column;
+}
+#divsec3 {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+
+  align-items: flex-start;
+}
+#imgstory {
+  width: 100%;
+  height: 500px;
+}
+#divh2p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 50px;
+}
+#divimgstory {
+  width: 150vw;
+  height: 500px;
+  margin-left: 100px;
+}
+#h222 {
+  font-size: 30px;
+}
+#p222 {
+  line-height: 30px;
+}
+.divlabel {
+  display: flex;
+  flex-direction: column;
+  width: 518px;
+  height: 38px;
+  color: gray;
+}
+.divform {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  background-color: white;
+
+  background-color: #f8f9fa;
+}
+form {
+  background-color: #f8f9fa;
+}
+#h1contact {
+  display: flex;
+  justify-content: center;
+}
+
+.divmessage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  color: gray;
+  margin-left: 212px;
+}
+.message1 {
+  height: 200px;
+  width: 83%;
+}
+
+.inp3 {
+  height: 200px;
+  width: 83%;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+}
+.inp1 {
+  background-color: rgb(255, 255, 255);
+  border-radius: 5px;
+}
+.inp2 {
+  background-color: rgb(255, 255, 255);
+  border-radius: 5px;
+}
+#contactbtn {
+  background-color: #ffc107;
+  width: 250px;
+  height: 50px;
+  margin-left: 212px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+#divcntbtn {
+  display: flex;
+  justify-content: center;
+  margin-right: 160px;
+}
+footer {
+  background-color: #343a40;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.socialmedia {
+  height: 20px;
+  width: 30px;
+}
+#divsocial {
+  display: flex;
+  align-items: center;
+}
+
+
+/* ================================
+   MOBILE PHONES  (max-width: 576px)
+   ================================ */
+@media (max-width: 576px) {
+
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .div2 {
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 0;
+  }
+
+  .herosection {
+    height: 350px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .herosection h1 {
+    font-size: 35px !important;
+  }
+
+  #divcontainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .divbox {
+    width: 90%;
+    height: auto;
+  }
+
+  .divbox img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ABOUT SECTION */
+  #divsec3 {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  #divimgstory {
+    margin-left: 0;
+    width: 100%;
+    height: auto;
+  }
+
+  #imgstory {
+    width: 100%;
+    height: auto;
+  }
+
+  /* CONTACT FORM */
+  .divform {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .divlabel, 
+  .inp1, .inp2, .inp3 {
+    width: 90% !important;
+  }
+
+  .divmessage {
+    margin-left: 0;
+    width: 90%;
+  }
+
+  #divcntbtn {
+    margin-right: 0;
+    justify-content: center;
+  }
+
+  #contactbtn {
+    margin-left: 0;
+    width: 90%;
+  }
+
+  /* FOOTER */
+  footer {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 20px;
+  }
+
+  #divsocial {
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+/* ================================
+   TABLETS  (max-width: 768px)
+   ================================ */
+@media (max-width: 768px) {
+
+  #divcontainer {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .divbox {
+    width: 300px;
+  }
+
+  #divsec3 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #divimgstory {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  /* Contact form spacing */
+  .divform {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #divcntbtn {
+    justify-content: center;
+  }
+}
+
+/* ================================
+   SMALL LAPTOPS (max-width: 992px)
+   ================================ */
+@media (max-width: 992px) {
+  #divcontainer {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .divbox {
+    width: 320px;
+  }
+}
